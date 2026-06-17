@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Desktop\\Practico-integrador\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Usuario\\Desktop\\Practico-integrador\\starter\\Datos\\AccesoPostgres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:starter\\Datos\\AccesoPostgres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Usuario\\Desktop\\Practico-integrador\\starter\\Datos\\AccesoSqlServer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:starter\\Datos\\AccesoSqlServer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccesoPostgres.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Practico-integrador\\starter\\Datos\\AccesoPostgres.cs",
+              "RelativeDocumentMoniker": "starter\\Datos\\AccesoPostgres.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Practico-integrador\\starter\\Datos\\AccesoPostgres.cs*",
+              "RelativeToolTip": "starter\\Datos\\AccesoPostgres.cs*",
+              "ViewState": "AgIAAHoBAAAAAAAAAAAAALsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T22:42:37.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccesoSqlServer.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Practico-integrador\\starter\\Datos\\AccesoSqlServer.cs",
+              "RelativeDocumentMoniker": "starter\\Datos\\AccesoSqlServer.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Practico-integrador\\starter\\Datos\\AccesoSqlServer.cs",
+              "RelativeToolTip": "starter\\Datos\\AccesoSqlServer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T22:42:28.822Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
